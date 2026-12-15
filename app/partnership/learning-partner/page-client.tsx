@@ -11,7 +11,8 @@ import {
   Building2,
   CheckCircle2,
   ChevronRight,
-  GraduationCap,
+  CheckCircle,
+  
   HeartHandshake,
   Mail,
   MessageCircle,
@@ -79,9 +80,9 @@ const partners = [
   },
   {
     icon: School,
-    label: "Universitas & Kampus",
-    title: "Universitas & Kampus",
-    desc: "Program persiapan karier alumni & mahasiswi siap kerja, mencakup career readiness, interview coaching, dan personal branding.", // TODO: belum dikonfirmasi sebagai target
+    label: "Sekolah & Kampus",
+    title: "Sekolah & Kampus",
+    desc: "Program persiapan karier siap kerja, mencakup career readiness, interview coaching, dan personal branding.", // TODO: belum dikonfirmasi sebagai target
     footer: "Career Accelerator",
     blob: "bg-primary/10",
     iconBg: "bg-primary",
@@ -109,25 +110,25 @@ const portfolio = [
     badge: "Women Community",
     stat: "👥 25 Anggota Perempuan Terlatih", // TODO: verifikasi angka
     title: "Build Your Confidence & Creative Skills",
-    desc: "Program intensif persiapan kepemimpinan dan kapabilitas digital bagi talenta perempuan muda.",
+    desc: "Rangkaian kelas intensif online yang ditujukan kepada 25 anggota komunitas Teens Club by Pigeon Teens untuk mengenal diri serta melatih kemampuan berbicara di depan umum.",
   },
+  // {
+  //   img: "/partnership/iampowered-polimedia.webp",
+  //   org:"Polimedia Kreatif Jakarta",
+  //   alt: "Universitas & Kampus",
+  //   badge: "Universitas & Kampus",
+  //   stat: "👥 850+ Pengusaha Perempuan Daerah", // TODO: verifikasi angka
+  //   title: "From Campus to Career",
+  //   desc: "Akselerasi kapasitas bisnis mandiri dan pendampingan mentor 1-on-1 bagi komunitas wirausaha perempuan.",
+  // },
   {
-    img: "/partnership/iampowered-polimedia.webp",
-    org:"Polimedia Kreatif Jakarta",
-    alt: "Universitas & Kampus",
-    badge: "Universitas & Kampus",
-    stat: "👥 850+ Pengusaha Perempuan Daerah", // TODO: verifikasi angka
-    title: "From Campus to Career",
-    desc: "Akselerasi kapasitas bisnis mandiri dan pendampingan mentor 1-on-1 bagi komunitas wirausaha perempuan.",
-  },
-  {
-    img: "",
+    img: "/partnership/perempuan-inovasi.webp",
     org:"Perempuan Inovasi",
     alt: "Lembaga & NGO",
     badge: "Lembaga & NGO",
-    stat: "👥 850+ Pengusaha Perempuan Daerah", // TODO: verifikasi angka
+    stat: "👥 3600+ Perempuan Mendaftar", // TODO: verifikasi angka
     title: "Beasiswa Career Development",
-    desc: "Akselerasi kapasitas bisnis mandiri dan pendampingan mentor 1-on-1 bagi komunitas wirausaha perempuan.",
+    desc: "Inisiatif yang digagas oleh Markoding, Yayasan Diansastrowardoyo dan Magnifique Indonesia, serta berkolaborasi dengan IBM SkillsBuild dan Grazedu untuk meningkatka kesiapan karier perempuan dalam menghadapi perkembangan teknologi dan dunia kerja",
   },
 ]
 
@@ -262,7 +263,7 @@ export default function LearningPartner() {
                       </p>
                       <div className="pt-6 mt-4 flex items-center text-primary text-xs font-semibold">
                         <span>{p.tag}</span>
-                        <ChevronRight className="h-4 w-4 ml-1" />
+                        <CheckCircle className="h-4 w-4 ml-1" />
                       </div>
                     </div>
                   ))}
@@ -315,12 +316,12 @@ export default function LearningPartner() {
         {p.desc}
       </p>
     </div>
-    <div
+    {/* <div
       className={`relative z-10 mt-6 pt-4 border-t border-[#FFD9E6] flex items-center justify-between ${p.footerColor} text-xs font-semibold`}
     >
       <span>{p.footer}</span>
       <BadgeCheck className="h-[18px] w-[18px]" />
-    </div>
+    </div> */}
   </div>
 ))}
               </div>
@@ -344,8 +345,8 @@ export default function LearningPartner() {
                 </p>
               </div>
   
-             {/* Portfolio Grid 3 Kolom */}
-              <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+             {/* Portfolio Grid 2 Kolom */}
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
                 {portfolio.map((item) => (
                   <div
                     key={item.title}
@@ -393,7 +394,7 @@ export default function LearningPartner() {
                       </div>
 
                       {/* Tombol */}
-                      <div className="pt-4 mt-4 border-t border-gray-100">
+                      {/* <div className="pt-4 mt-4 border-t border-gray-100">
                         <a
                           className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-full text-sm font-semibold text-primary border border-primary/40 hover:bg-pink-100/40 transition-all"
                           href="#hubungi-kami"
@@ -401,7 +402,7 @@ export default function LearningPartner() {
                           <span>Lihat Detail</span>
                           <ArrowRight className="h-4 w-4" />
                         </a>
-                      </div>
+                      </div> */}
                     </div>
                   </div>
                 ))}
