@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from 'react';
-import { Target, Eye, Heart, Users, Sparkles, Star, ArrowRight, BookOpen, Award, Globe } from 'lucide-react';
+import { Target, Eye, Heart, Users, Sparkles, Star, ArrowRight, BookOpen, Award, HeartHandshake } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 
@@ -12,22 +12,7 @@ const AboutUs = () => {
     setIsVisible(true);
   }, []);
 
-  const visionMission = [
-    {
-      icon: Eye,
-      title: 'Visi',
-      description: 'Menjadi platform pembelajaran terdepan yang memberdayakan perempuan muda Indonesia untuk mencapai potensi terbaik mereka dalam karir dan kehidupan personal. ✨',
-      gradient: 'from-primary to-primary-light',
-      bgPattern: 'from-pink-50 to-rose-50'
-    },
-    {
-      icon: Target,
-      title: 'Misi',
-      description: 'Menyediakan pendidikan berkualitas tinggi, mentoring inspiratif, dan komunitas supportif yang membantu perempuan muda berkembang dengan percaya diri dan mencapai impian mereka. 💕',
-      gradient: 'from-primary-light to-pink-400',
-      bgPattern: 'from-rose-50 to-pink-50'
-    }
-  ];
+  
 
   const cultures = [
     {
@@ -128,7 +113,7 @@ const AboutUs = () => {
       link: '/wcl-pbi/s'
     },
     {
-      icon: Award,
+      icon: HeartHandshake,
       title: 'Kolaborasi dengan Kami',
       description: 'Punya visi yang sama dan ingin menciptakan kolaborasi kegiatan bareng?',
       buttonText: 'Diskusi Sekarang',
